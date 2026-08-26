@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "PathFinder SA",
+    "slug": "pathfinder-sa",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#12162B"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": false, "bundleIdentifier": "za.co.pathfindersa.app" },
+    "android": { "package": "za.co.pathfindersa.app" },
+    "web": { "bundler": "metro" }
+  }
+}
